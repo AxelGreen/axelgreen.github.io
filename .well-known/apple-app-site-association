@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "7BU3JA8Q82.com.oleksa.siryi.calendaralarm"
+        ],
+        "components": [
+          {
+            "/": "/calendar-alarm-landing/open*"
+          }
+        ]
+      }
+    ]
+  }
+}
